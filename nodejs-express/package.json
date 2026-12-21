@@ -1,0 +1,16 @@
+{
+  "name": "cch-nodejs-express-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal Node.js + Express starter for CheapCheapHosting",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
